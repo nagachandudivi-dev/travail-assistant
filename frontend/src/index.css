@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #374151; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #4b5563; }
+
+/* Prose overrides for dark chat */
+.prose-invert pre {
+  @apply bg-gray-900 border border-gray-700 rounded-xl;
+}
+.prose-invert code {
+  @apply bg-gray-900 text-brand-300 px-1 py-0.5 rounded text-xs;
+}
+.prose-invert a {
+  @apply text-brand-400 hover:text-brand-300;
+}
+.prose-invert table {
+  @apply text-xs;
+}
+.prose-invert th {
+  @apply bg-gray-700;
+}
+
+/* Custom pulseDot keyframe (referenced by TypingIndicator) */
+@keyframes pulseDot {
+  0%, 80%, 100% { transform: scale(0); opacity: 0.4; }
+  40% { transform: scale(1); opacity: 1; }
+}

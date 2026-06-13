@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build *)",
+      "Bash(dotnet run *)",
+      "Bash(taskkill /PID 13932 /F)",
+      "PowerShell(Stop-Process -Id 13932 -Force -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Process -Name \"TravailAssistant.API\" -ErrorAction SilentlyContinue)",
+      "PowerShell(Stop-Process -Force)",
+      "Bash(az --version)",
+      "Bash(az account *)",
+      "Bash(az sql *)",
+      "Bash(wait)",
+      "Bash(python3 -c \"import json; d=json.load\\(open\\('/c/Users/nagud/OneDrive/Desktop/Travill Assistant/backend/TravailAssistant.API/appsettings.json'\\)\\); print\\(d['OpenAI']['ApiKey']\\)\")",
+      "Bash(python -c \"import json; d=json.load\\(open\\('/c/Users/nagud/OneDrive/Desktop/Travill Assistant/backend/TravailAssistant.API/appsettings.json'\\)\\); print\\(d['OpenAI']['ApiKey']\\)\")",
+      "Bash(az webapp *)",
+      "Bash(npm install *)",
+      "Bash(npx vite *)",
+      "Bash(dotnet publish *)",
+      "Bash(python -c ' *)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\" \"https://travailapi7391.azurewebsites.net/api/chat/history?userId=1\")",
+      "Bash(curl -s \"https://travailapi7391.azurewebsites.net/api/chat/history?userId=1\")",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\" \"https://travailapi7391.azurewebsites.net/swagger\")",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\" \"https://travailapi7391.azurewebsites.net/\")",
+      "Bash(mkdir -p /tmp/applogs)",
+      "Read(//tmp/**)",
+      "Bash(curl -s -w \"\\\\nHTTP %{http_code}\" \"https://travailapi7391.azurewebsites.net/api/chat/history?userId=1\")",
+      "Bash(curl -s \"https://travailapi7391.azurewebsites.net/\")",
+      "Bash(python -c \"import sys; print\\(sys.stdin.read\\(\\)[:500]\\)\")",
+      "Bash(curl -sv \"https://travailapi7391.azurewebsites.net/api/chat/history?userId=1\")",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\" \"https://travailapi7391.azurewebsites.net/swagger/v1/swagger.json\")"
+    ]
+  }
+}
